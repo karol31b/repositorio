@@ -1,2 +1,2 @@
 print("Hola mundo")
-print("l impresion de prueba")
+print("la impresion de prueba")
